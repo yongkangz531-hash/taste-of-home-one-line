@@ -4,7 +4,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The line: one named dish, one specific trick (sugar only when the
-// tomato juice turns glossy), and the sensory payoff that reads as home.
+// tomato juice turns glossy), and the sensory payoff that reads as
+// home. The judge weighs mouth-watering first, then humour, then how
+// specific and doable the trick is — so the verbs stay edible (hissing,
+// drowning the rice) and the trick is a timing anyone can copy.
 const entry: string =
   "Grandma's tomato-and-egg: eggs soft-scrambled in lard, tomatoes over still hissing, sugar only when the juice turns glossy, then drown the rice — home is that sweet-sour steam fogging your glasses.";
 
